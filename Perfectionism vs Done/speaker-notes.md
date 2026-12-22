@@ -4,52 +4,62 @@
 
 Good morning everyone.
 
-Look at the grid on the slide. Most of the work is already solid, a few important pieces are still waiting, and the magnifying glass is zoomed all the way in on one tiny corner square.
+Look at the picture. We have all been there: leaning in close to polish one tiny detail on a screen while a whole stack of finished work waits right behind us.
 
-We all want to do good work. Today we will spend a few minutes talking about perfectionism, when polishing starts hurting more than it helps, and how to know when good enough is actually the safer choice.
+Caring about quality is great. Today we will talk for a few minutes about the line between solid work and endless polishing, and why shipping good, safe work beats holding onto something forever.
 
 ---
 
-## Slide 2: The last tiny polish costs the most.
+## Slide 2: Polishing tiny details costs real time.
 
-Most real value happens early: making the change work, testing the risky parts, and keeping it clear.
+Most of the value in a task comes early: solving the real bug, covering the key case, and testing it.
 
-Once you pass that sweet spot, extra polishing eats a lot of time for very small gains. And research backs this up. A workplace meta-analysis in the Journal of Applied Psychology found that being a perfectionist did not reliably lead to better job performance, and worrying constantly about mistakes pushed burnout higher.
+Once that is done, extra hours of renaming variables, tweaking tiny spacing, or polishing code nobody reads often stop paying off. Worse, while we shine one small frame, a bigger alert sits waiting on the next screen.
+
+A 2018 meta-analysis in the Journal of Applied Psychology found perfectionism at work clearly raises stress and strain, yet shows no reliable overall boost in job performance.
 
 Source: Harari, D., Swider, B. W., Steed, L. B., & Breidenthal, A. P. (2018). Journal of Applied Psychology, 103(10), 1121-1144. https://doi.org/10.1037/apl0000324
 
 ---
 
-## Slide 3: How perfectionism slows a team down
+## Slide 3: How perfectionism slows us down
 
-Compare those two bars on the left. Small, finished pieces get fixes out sooner and stay easy to check. One giant 'perfect' task blocks everything behind it until the deadline forces a rush.
+Look at the dashed red loop on the notepad. Instead of moving calmly through the steps toward the finish flag, perfectionism keeps us spinning over one tiny spot.
 
-A 2017 meta-analysis in the European Journal of Personality found that perfectionistic worries, especially fear of making mistakes, are closely linked to putting work off.
+Three things usually happen:
+1. Working code gets rewritten over and over until a small fix eats the whole afternoon.
+2. We hold back pull requests or delay starting because we worry people will judge an imperfect draft.
+3. When a real urgent issue lands, our energy is already gone.
+
+A 2017 meta-analysis clarified an important nuance: having high standards is not the enemy. What causes procrastination and avoidance is perfectionistic worry, meaning fear of mistakes and harsh judgment.
 
 Source: Sirois, F. M., Molnar, D. S., & Hirsch, J. K. (2017). European Journal of Personality, 31(2), 137-159. https://doi.org/10.1002/per.2098
 
 ---
 
-## Slide 4: Signs you are polishing too long
+## Slide 4: Signs you are stuck polishing
 
-Here are four quiet signs you may have passed the useful point of polishing. It is easy to miss them in the moment because working on tiny details can feel productive.
+How do you spot when healthy care slips into over-polishing? Watch for these four signs.
 
-A large 2016 review in Personality and Social Psychology Review linked harsh perfectionistic worries with higher burnout and emotional exhaustion. Catching these signs early saves your energy for the work that matters.
+You catch yourself adjusting a line nobody will notice. A 20-minute bug fix turns into a full rewrite. You keep a draft hidden because it does not feel spotless yet. Or urgent tickets sit waiting while you tidy old code.
+
+In a 2016 meta-analysis, Hill and Curran found that constant worry over imperfect work is closely tied to burnout and exhaustion. Catching the habit early protects both the team and your energy.
 
 Source: Hill, A. P., & Curran, T. (2016). Personality and Social Psychology Review, 20(3), 269-288. https://doi.org/10.1177/1088868315596286
 
 ---
 
-## Slide 5: Four ways to ship safely and stay sane
+## Slide 5: Four ways to ship safely
 
-Good enough does not mean sloppy. It means finishing what actually matters and stopping when extra tweaks stop helping.
+Good enough does not mean sloppy. It means reliable, tested, and ready to help people today.
 
-1. Agree on what 'done' looks like before you begin.
-2. Fix real bugs and risks before polishing minor details.
-3. Put a short time limit on optional cleanup.
-4. Share work early so a teammate can help spot what truly needs fixing.
+Four simple habits keep us moving safely:
+1. Define done before you start. Agree on the checks that actually matter, then stop when they pass.
+2. Fix what matters first. Solve real bugs and risks now; put nice-to-have polish on a follow-up ticket.
+3. Ship in small steps. Small changes are safer to review and easier to roll back.
+4. Share early drafts. A five-minute chat with a teammate saves hours of solo tweaking.
 
-Psychologists call this 'satisficing': choosing an option that meets your needs well. Schwartz et al. (2002) found people who do this tend to feel less regret and strain than people chasing the single best option.
+Psychologist Barry Schwartz and colleagues found that "maximizers" who keep searching for the single best option tend to experience more regret and lower satisfaction than "satisficers" who choose what meets their bar and move forward.
 
 Source: Schwartz, B., Ward, A., Monterosso, J., et al. (2002). Journal of Personality and Social Psychology, 83(5), 1178-1197. https://doi.org/10.1037/0022-3514.83.5.1178
 
@@ -57,15 +67,13 @@ Source: Schwartz, B., Ward, A., Monterosso, J., et al. (2002). Journal of Person
 
 ## Slide 6: Closing & Sources
 
-That is our takeaway for today. Perfect often waits too long. Work that is clear, tested, and ready keeps the whole team moving safely.
+That is it for today. Remember this one simple line: done and safe beats perfect and stuck on your laptop.
 
-Save your best energy for the problems that really matter, and let go of the tiny tweaks nobody needs. Have a calm, focused day.
+Save your energy for the fixes that really help users, ship small working steps, and look out for each other when someone starts circling a tiny detail. Have a calm, steady day.
 
----
+Full verified references:
+- Harari, D., Swider, B. W., Steed, L. B., & Breidenthal, A. P. (2018). Is perfect good? A meta-analysis of perfectionism in the workplace. Journal of Applied Psychology, 103(10), 1121-1144. https://doi.org/10.1037/apl0000324
+- Sirois, F. M., Molnar, D. S., & Hirsch, J. K. (2017). A meta-analytic and conceptual update on the associations between procrastination and multidimensional perfectionism. European Journal of Personality, 31(2), 137-159. https://doi.org/10.1002/per.2098
+- Hill, A. P., & Curran, T. (2016). Multidimensional perfectionism and burnout: A meta-analysis. Personality and Social Psychology Review, 20(3), 269-288. https://doi.org/10.1177/1088868315596286
+- Schwartz, B., Ward, A., Monterosso, J., et al. (2002). Maximizing versus satisficing: Happiness is a matter of choice. Journal of Personality and Social Psychology, 83(5), 1178-1197. https://doi.org/10.1037/0022-3514.83.5.1178
 
-### Verified References
-
-- Harari, D., Swider, B. W., Steed, L. B., & Breidenthal, A. P. (2018). Is perfect good? A meta-analysis of perfectionism in the workplace. *Journal of Applied Psychology*, 103(10), 1121-1144. https://doi.org/10.1037/apl0000324
-- Sirois, F. M., Molnar, D. S., & Hirsch, J. K. (2017). A meta-analytic and conceptual update on the associations between procrastination and multidimensional perfectionism. *European Journal of Personality*, 31(2), 137-159. https://doi.org/10.1002/per.2098
-- Hill, A. P., & Curran, T. (2016). Multidimensional perfectionism and burnout: A meta-analysis. *Personality and Social Psychology Review*, 20(3), 269-288. https://doi.org/10.1177/1088868315596286
-- Schwartz, B., Ward, A., Monterosso, J., et al. (2002). Maximizing versus satisficing: Happiness is a matter of choice. *Journal of Personality and Social Psychology*, 83(5), 1178-1197. https://doi.org/10.1037/0022-3514.83.5.1178
