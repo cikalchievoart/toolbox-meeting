@@ -23,3 +23,8 @@ Short 5-minute team talks with slides, PDF handouts, verified references, and sp
   - [`Ask_the_Goal_Toolbox_Talk.pptx`](./Ask%20the%20Goal%20Behind%20the%20Request/Ask_the_Goal_Toolbox_Talk.pptx)
   - [`Ask_the_Goal_Toolbox_Talk.pdf`](./Ask%20the%20Goal%20Behind%20the%20Request/Ask_the_Goal_Toolbox_Talk.pdf)
   - [`speaker-notes.md`](./Ask%20the%20Goal%20Behind%20the%20Request/speaker-notes.md)
+
+- **Handoff With Context**
+  - [`Handoff_With_Context_Toolbox_Talk.pptx`](./Handoff%20With%20Context/Handoff_With_Context_Toolbox_Talk.pptx)
+  - [`Handoff_With_Context_Toolbox_Talk.pdf`](./Handoff%20With%20Context/Handoff_With_Context_Toolbox_Talk.pdf)
+  - [`speaker-notes.md`](./Handoff%20With%20Context/speaker-notes.md)
