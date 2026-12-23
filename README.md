@@ -1,6 +1,6 @@
-﻿# Toolbox Meeting
+# Toolbox Meeting
 
-Short 5-minute team talks with slides, PDF handouts, verified references, and speaker notes.
+Short 5-minute team talks with slides, PDF handouts, verified references, and speaker notes. Each deck uses its own distinct palette, typography, layout, and narrative tailored to its topic (see [`AGENTS.md`](./AGENTS.md)).
 
 ## Topics
 
@@ -13,3 +13,8 @@ Short 5-minute team talks with slides, PDF handouts, verified references, and sp
   - [`Perfectionism_vs_Done_Toolbox_Talk.pptx`](./Perfectionism%20vs%20Done/Perfectionism_vs_Done_Toolbox_Talk.pptx)
   - [`Perfectionism_vs_Done_Toolbox_Talk.pdf`](./Perfectionism%20vs%20Done/Perfectionism_vs_Done_Toolbox_Talk.pdf)
   - [`speaker-notes.md`](./Perfectionism%20vs%20Done/speaker-notes.md)
+
+- **Default Mode**
+  - [`Default_Mode_Toolbox_Talk.pptx`](./Default%20Mode/Default_Mode_Toolbox_Talk.pptx)
+  - [`Default_Mode_Toolbox_Talk.pdf`](./Default%20Mode/Default_Mode_Toolbox_Talk.pdf)
+  - [`speaker-notes.md`](./Default%20Mode/speaker-notes.md)
